@@ -22,7 +22,7 @@ RegisterNetEvent('txAdmin:events:scheduledRestart', function(data)
     for _, src in pairs(players) do
         exports["lb-phone"]:SendNotification(src, {
             app = "Weather", -- must match LB Phone Weather app id
-            title = "JuggLife Weather Service", -- The Title For The Notification
+            title = "YOUR SERVER NAME Weather Service", -- The Title For The Notification
             content = message
         })
     end
