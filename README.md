@@ -7,3 +7,7 @@ This script/addon is all open source so u can edit it to how u like and change t
 Any help on this script add my discord | v2codie23 and ill reply when i can
 
 Thanks for downloading my script !!!!!
+
+Works With qbox | qbcore  
+
+Tebex For more stuff is coming soon..
